@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.conda/
+
+# PyInstaller
+*.manifest
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Config (contains API key)
+config.json
+stats.json
+
+# Audio files
+lingsheng/
+
+# Tests
+test_sound.py
+test_main_audio.py
+diagnose_sound.py
+
+# Build
+build/
+dist/
+*.exe
